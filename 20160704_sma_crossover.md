@@ -4,7 +4,7 @@ PyAlgoTrade就不多做介绍了，直接用例子说明怎么用它来获取美
 
 首先官方[有篇教程](http://gbeced.github.io/pyalgotrade/docs/v0.17/html/tutorial.html)，里面介绍了一些基本API的用法。如果不想自己输入的可以参考[这个笔记](https://github.com/upbit/pyalgotrade-step-by-step/blob/master/20160704_sma_crossover/myPyAlgoTrade.ipynb)，从雅虎财经获取tcehy的2016数据做回测。
 
-## [SMA crossover](https://github.com/gbeced/pyalgotrade/blob/master/samples/sma_crossover.py)
+## 策略1：[SMA crossover](https://github.com/gbeced/pyalgotrade/blob/master/samples/sma_crossover.py)
 
 官方教程里第一个就是SMA(简单移动平均线)，从模型的`onBars()`可以看出，只要价格和SMA交叉，就决定是买入还是卖出。每次买入用现在的现金的90%除以股价：
 
@@ -27,7 +27,7 @@ run() 后可以看到效果，如果是买腾讯(TCEHY)今年(2016)的股票，�
 2016-07-01 00:00:00 strategy [INFO] Final portfolio value: $1013571.40
 ~~~
 
-## 15日均线和30日均线
+## 策略2：15日均线 / 30日均线
 
 随手Google了篇SMA的应用，里面提到在SMA-15/SMA-30交叉时决策买卖，下面我们来调整下模型以验证策略的好坏：
 
