@@ -106,3 +106,5 @@ rsi的计算也是有专门库的，所以用起来很简单。主要多了几�
 ~~~
 
 好像赚的还不如之前来得多。简单看了下应该是买入策略不够激进，比如在整体上升的形势中将买入阈值调为80，最终收益将变成`$1055027.71`
+
+完整策略源码：[20160706_RSI/rsi2_test.py](https://github.com/upbit/pyalgotrade-step-by-step/blob/master/20160706_RSI/rsi2_test.py)
