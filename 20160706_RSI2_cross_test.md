@@ -1,4 +1,5 @@
-# 初识PyAlgoTrade - RSI2 (2-period RSI strategy)
+# 初识[PyAlgoTrade](https://github.com/gbeced/pyalgotrade)
+## RSI2 (2-period RSI strategy)
 
 接上回，教程的[Optimizing](http://gbeced.github.io/pyalgotrade/docs/v0.17/html/tutorial.html#optimizing)部分提到一种RSI2策略。这是一种简单的均值回归投资策略，当达到某个阈值时买入或卖出，对应的例子简短易懂。
 
