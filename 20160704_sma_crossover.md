@@ -1,4 +1,5 @@
-# 初识[PyAlgoTrade](https://github.com/gbeced/pyalgotrade) - SMA
+# 初识[PyAlgoTrade](https://github.com/gbeced/pyalgotrade)
+## SMA
 
 PyAlgoTrade就不多做介绍了，直接用例子说明怎么用它来获取美股腾讯(TCEHY)的历史交易数据，并用简单的SMA来决定如何买卖。
 
