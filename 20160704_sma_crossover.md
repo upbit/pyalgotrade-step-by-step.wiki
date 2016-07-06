@@ -23,6 +23,8 @@ PyAlgoTrade就不多做介绍了，直接用例子说明怎么用它来获取美
 
 run() 后可以看到效果，如果是买腾讯(TCEHY)今年(2016)的股票，只能赚到一点点零头...
 
+![SMA1](https://github.com/upbit/pyalgotrade-step-by-step/raw/master/20160704_sma_crossover/SMA_figure1.png)
+
 ~~~
 2016-07-01 00:00:00 strategy [INFO] Final portfolio value: $1013571.40
 ~~~
@@ -57,6 +59,8 @@ class SMACrossOverEx(strategy.BacktestingStrategy):
 ~~~
 
 然后参考教程在`onEnterOk()/onExitOk()`增加买卖提示，输出如下：
+
+![SMA2](https://raw.githubusercontent.com/upbit/pyalgotrade-step-by-step/master/20160704_sma_crossover/SMA_figure2.png)
 
 ~~~
 2015-03-12 00:00:00 strategy [INFO] BUY at $17.03
