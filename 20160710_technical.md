@@ -14,3 +14,8 @@ PyAlgoTrade里提供了不少算法的实现，之前已经接触的有cross和r
 
 1. [Hurst Exponent](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/hurst.py): Hurst指数是用来衡量时间序列是否有长期记忆的一个指标。Hurst指数>0.5记忆强，未来的增量和过去的增量相关，继续保持现有趋势的可能性强；Hurst指数< 0.5，很有可能是记忆的转弱，趋势结束和反转的开始(mean reversion)。相关文档：[大盘趋势预测：R/S方法计算Hurst指数](http://xueqiu.com/7381621247/68153511)
 
+1. [Three Line Break Charts](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/linebreak.py): 新三价线指标(TLB)属于图表型指标，是反映价格变动的一系列竖线，之所以叫新三值线，是因为绘制这种图表时，需采用典型的数字"三"作为转值的标准。其原理是若三根K线持续上涨(或下跌)创短期新高(或新低)，则发出红色(或黑色)的柱状买入(或卖出)信号。好像日本那边兴起的，相关文档：[StockCharts-Three Line Break Charts](http://stockcharts.com/school/doku.php?id=chart_school:chart_analysis:three_line_break)
+
+1. [Least Squares Regression](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/linreg.py): 直译是最小二乘回归，网上资料太少，用途不明...
+
+1. [(Exponential) Moving Average](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/ma.py): 最初例子里用过了，移动平均线相关实现。其中包含简单移动平均线、指数移动平均线以及加权移动平均线三种。
