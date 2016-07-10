@@ -18,4 +18,4 @@ PyAlgoTrade里提供了不少算法的实现，之前已经接触的有cross和r
 
 1. [Least Squares Regression](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/linreg.py): 直译是最小二乘回归，网上资料太少，用途不明...
 
-1. [Moving Average](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/ma.py): 最初例子里用过了，移动平均线相关实现。其中包含简单移动平均线、指数移动平均线以及加权移动平均线三种。
+1. [Moving Average](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/ma.py): 最初例子里用过了，移动平均线相关实现。其中包含[简单移动平均线](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/ma.py)、[指数移动平均线](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/ma.py)以及[加权移动平均线](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/ma.py)三种。
