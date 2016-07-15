@@ -8,7 +8,7 @@ PyAlgoTrade里提供了不少算法的实现，之前已经接触的有cross和r
 
 1. [Cross](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/cross.py): 返回两条曲线在指定区间内交叉的次数。例如[SMA_crossover.py](https://github.com/gbeced/pyalgotrade/blob/master/samples/sma_crossover.py#L32)里用于判断5日均线和30日均线的交叉方向
 
-1. [Cumulative Return](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/cumret.py): 用于计算数据系列的累计会报?
+1. [Cumulative Return](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/cumret.py): 用于计算数据系列的累计回报?
 
 1. [High/Low](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/highlow.py): 返回数据系列的最高/最低值
 
