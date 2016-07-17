@@ -12,7 +12,8 @@ PyAlgoTrade里提供了不少算法的实现，之前已经接触的有cross和r
 1. [hurst.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/hurst.py) - Hurst Exponent, Hurst指数
 1. [linebreak.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/linebreak.py) - Three Line Break Charts (TLB), 新三价线指标
 1. [linreg.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/linreg.py) - Least Squares Regression, 最小二乘回归
-1. [https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/ma.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/ma.py) - Moving Average (MA), 移动平均线
+1. [ma.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/ma.py) - Moving Average (MA), 移动平均线
+1. 
 
 ## 算法解释
 
