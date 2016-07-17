@@ -18,7 +18,7 @@ PyAlgoTrade里提供了不少算法的实现，之前已经接触的有cross和r
 Ratio, 计算比例
 1. [roc.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/roc.py) - Rate of change, 计算变化率
 1. [rsi.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/rsi.py) - Relative Strength Index (RSI), 相对强弱指数
-1. [stats.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/stats.py) - 包含 Standard deviation (标准差) 和 Z-Score (Z分数破产指标)
+1. [stats.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/stats.py) - 包含 Standard deviation (标准差) 和 Z-Score
 1. [stoch.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/stoch.py) - Fast Stochastic Oscillator (Fast KD), 快速随机指标
 1. [vwap.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/vwap.py) - Volume Weighted Average Price (VWAP), 成交量加权平均价
 
