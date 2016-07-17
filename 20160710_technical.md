@@ -13,7 +13,14 @@ PyAlgoTrade里提供了不少算法的实现，之前已经接触的有cross和r
 1. [linebreak.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/linebreak.py) - Three Line Break Charts (TLB), 新三价线指标
 1. [linreg.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/linreg.py) - Least Squares Regression, 最小二乘回归
 1. [ma.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/ma.py) - Moving Average (MA), 移动平均线
-1. 
+1. [macd.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/macd.py) - Moving Average Convergence-Divergence (MACD), 移动平均收敛发散指标
+1. [ratio.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/ratio.py) - 
+计算比例
+1. [roc.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/roc.py) - Rate of change, 计算变化率
+1. [rsi.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/rsi.py) - Relative Strength Index (RSI), 相对强弱指数
+1. [stats.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/stats.py) - 包含 Standard deviation (标准差) 和 Z-Score (Z分数破产指标)
+1. [stoch.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/stoch.py) - Fast Stochastic Oscillator (Fast KD), 快速随机指标
+1. [vwap.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/vwap.py) - Volume Weighted Average Price (VWAP), 成交量加权平均价
 
 ## 算法解释
 
