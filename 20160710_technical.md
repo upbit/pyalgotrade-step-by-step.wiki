@@ -7,7 +7,7 @@ PyAlgoTrade里提供了不少算法的实现，之前已经接触的有cross和r
 1. [atr.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/atr.py) - Average True Range (ATR), 真实波幅
 1. [bollinger.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/bollinger.py) - Bollinger Bands (BOLL), 布林带
 1. [cross.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/cross.py) - 计算区域内交叉的次数
-1. [cumret.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/cumret.py) - 计算累计回报
+1. [cumret.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/cumret.py) - Cumulative Returns, 计算累计回报
 1. [highlow.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/highlow.py) - 计算最高/最低值
 1. [hurst.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/hurst.py) - Hurst Exponent, Hurst指数
 1. [linebreak.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/linebreak.py) - Three Line Break Charts (TLB), 新三价线指标
@@ -15,7 +15,7 @@ PyAlgoTrade里提供了不少算法的实现，之前已经接触的有cross和r
 1. [ma.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/ma.py) - Moving Average (MA), 移动平均线
 1. [macd.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/macd.py) - Moving Average Convergence-Divergence (MACD), 移动平均收敛发散指标
 1. [ratio.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/ratio.py) - 
-计算比例
+Ratio, 计算比例
 1. [roc.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/roc.py) - Rate of change, 计算变化率
 1. [rsi.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/rsi.py) - Relative Strength Index (RSI), 相对强弱指数
 1. [stats.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/stats.py) - 包含 Standard deviation (标准差) 和 Z-Score (Z分数破产指标)
