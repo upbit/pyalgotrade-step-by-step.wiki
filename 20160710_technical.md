@@ -2,6 +2,20 @@
 
 PyAlgoTrade里提供了不少算法的实现，之前已经接触的有cross和rsi。那么还有哪些工具可以直接使用呢？
 
+## 算法列表
+
+1. [atr.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/atr.py) - Average True Range (ATR), 真实波幅
+1. [bollinger.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/bollinger.py) - Bollinger Bands (BOLL), 布林带
+1. [cross.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/cross.py) - 计算区域内交叉的次数
+1. [cumret.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/cumret.py) - 计算累计回报
+1. [highlow.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/highlow.py) - 计算最高/最低值
+1. [hurst.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/hurst.py) - Hurst Exponent, Hurst指数
+1. [linebreak.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/linebreak.py) - Three Line Break Charts (TLB), 新三价线指标
+1. [linreg.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/linreg.py) - Least Squares Regression, 最小二乘回归
+1. [https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/ma.py](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/ma.py) - Moving Average (MA), 移动平均线
+
+## 算法解释
+
 1. [Average True Range (ATR)](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/atr.py): 真实波幅旨在测量价格的波动性，不提供价格的方向，只是告欣我们价格变动的程度。常用在设置止损点，相关文档：[StockCharts-ATR](http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:average_true_range_atr) / [ATR应用](http://xueqiu.com/7060676637/67698153)
 
 1. [Bollinger Bands (BOLL)](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/bollinger.py): 其利用统计原理，求出股价的标准差及其信赖区间，从而确定股价的波动范围及未来走势，利用波带显示股价的安全高低价位，因而也被称为布林带。常用于震荡横盘状态形成/结束的判断，相关文档：[StockCharts-Bollinger Bands](http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:bollinger_bands) / [BOLL三线粘合越紧密，股票爆发的潜力越强](http://xueqiu.com/6417872824/69852351)
