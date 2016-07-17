@@ -1,6 +1,6 @@
 # [pyalgotrade/technical](https://github.com/gbeced/pyalgotrade/tree/master/pyalgotrade/technical)
 
-PyAlgoTrade里提供了不少算法的实现，之前已经接触的有cross和rsi。那么还有哪些工具可以直接使用呢？
+PyAlgoTrade里提供了不少算法的实现，之前已经接触的有cross和rsi。那么还有哪些工具可以直接使用呢？[PyAlgoTradeCN代码的文档说明](http://lizenghai.com/doc/PyAlgoTradeDocCN/technical.html)
 
 ## 算法列表
 
