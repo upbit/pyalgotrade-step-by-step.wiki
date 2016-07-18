@@ -41,3 +41,17 @@ Ratio, 计算比例
 1. [Least Squares Regression](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/linreg.py): 直译是最小二乘回归，网上资料太少，用途不明...
 
 1. [Moving Average](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/ma.py): 最初例子里用过了，移动平均线相关实现。其中包含[简单移动平均线](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/ma.py#L66)、[指数移动平均线](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/ma.py#L103)以及[加权移动平均线](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/ma.py#L135)三种。
+
+1. [Moving Average Convergence-Divergence](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/macd.py): 移动平均收敛发散指标，即MACD。一般使用12,26,9日线，相关文档：[StockCharts-MACD](http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:moving_average_convergence_divergence_macd)
+
+1. [Ratio](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/ratio.py): 计算当前和之前值的变化比例
+
+1. [Rate of change](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/roc.py): 计算与N天前值的变化率，相关文档：[Rate of Change (ROC)](http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:rate_of_change_roc_and_momentum)
+
+1. [Relative Strength Index](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/rsi.py): 相对强弱指数。强弱指标保持高于50表示为强势市场，反之低于50表示为弱势市场；强弱指标多在70与30之间波动。当六日指标上升到达80时，表示股市已有超买现象，当六日强弱指标下降至20时，表示股市有超卖现象([Wiki](http://wiki.mbalib.com/wiki/%E7%9B%B8%E5%AF%B9%E5%BC%BA%E5%BC%B1%E6%8C%87%E6%A0%87))。相关文档：[Relative Strength Index (RSI)](http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:relative_strength_index_rsi)
+
+1. [Standard deviation / Z-Score](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/stats.py): 计算数据系列的标准差和Z-Score
+
+1. [Fast Stochastic Oscillator](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/stoch.py): 快速随机指标
+
+1. [Volume Weighted Average Price](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/vwap.py): 成交量加权平均价
