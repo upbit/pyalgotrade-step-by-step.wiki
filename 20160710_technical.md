@@ -54,4 +54,4 @@ Ratio, 计算比例
 
 1. [Fast Stochastic Oscillator](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/stoch.py): 快速随机指标。原名%K&%D，是技术分析中的一种动量分析方法，采用超买和超卖的概念。StochasticOscillator默认返回%K，需要使用`getD`获取%D。相关文档：[StockCharts-Stochastic Oscillator](http://stockcharts.com/school/doku.php?st=stochastic+oscillator&id=chart_school:technical_indicators:stochastic_oscillator_fast_slow_and_full)
 
-1. [Volume Weighted Average Price](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/vwap.py): 成交量加权平均价
+1. [Volume Weighted Average Price](https://github.com/gbeced/pyalgotrade/blob/master/pyalgotrade/technical/vwap.py): 成交量加权平均价，即VWAP
